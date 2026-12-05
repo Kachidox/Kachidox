@@ -1,16 +1,13 @@
-## Hi there 👋
+**Kachidox – Fashion E-commerce Platform**
 
-<!--
-**Kachidox/Kachidox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kachidox is a fashion and lifestyle retail venture focused on contemporary clothing, footwear, bags, and accessories for men and women.
 
-Here are some ideas to get you started:
+This repository documents the design and development of the Kachidox e-commerce platform, an independently developed digital storefront intended to support both Kachidox-manufactured products and merchandise from other fashion brands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The project aims to create a scalable, user-friendly online retail experience, incorporating product discovery, category-based navigation, product listings, and eventually integrated shopping and order-management functionality.
+
+Beyond establishing an online storefront, Kachidox represents a broader vision of building a scalable fashion, retail, and manufacturing enterprise with a strong digital foundation.
+
+**Project Status:** In Development
+
+**Focus Areas:** Web Development | E-commerce | Fashion Retail | UI/UX Design | Digital Commerce
